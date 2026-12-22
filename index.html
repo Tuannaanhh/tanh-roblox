@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanh Roblox — Tải Delta X &amp; Gia nhập Discord</title>
+  <meta name="description" content="Trang tải chính thức Delta X (VNG, Global, iOS IPA) của Tanh Roblox. Tham gia Discord để nhận script, bypass key và cập nhật mới nhất." />
+  <meta property="og:title" content="Tanh Roblox ★ — Kho tải Delta X" />
+  <meta property="og:description" content="Tải nhanh Delta X VNG, Global &amp; iOS IPA và gia nhập cộng đồng Discord Tanh Roblox." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310b981'/%3E%3Cpath d='M32 14l5.2 10.6 11.7 1.7-8.5 8.2 2 11.7L32 40.7 21.6 46.2l2-11.7-8.5-8.2 11.7-1.7z' fill='%230b0f17'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: rgba(20, 26, 38, 0.88);
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --emerald: #10b981;
+      --emerald-hover: #059669;
+      --discord: #5865f2;
+      --discord-hover: #4752c4;
+      --blue: #38bdf8;
+      --amber: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(88, 101, 242, 0.2), transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(16, 185, 129, 0.16), transparent 45%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 40px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .header {
+      text-align: center;
+      padding: 12px 8px 4px;
+    }
+
+    .logo {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 14px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #10b981, #047857);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 26px;
+      color: #061410;
+      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.28);
+      letter-spacing: -1px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    h1 .star {
+      color: #fbbf24;
+    }
+
+    .subtitle {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .discord-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: var(--discord);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(88, 101, 242, 0.32);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .discord-btn:hover {
+      background: var(--discord-hover);
+    }
+
+    .discord-btn:active {
+      transform: scale(0.98);
+    }
+
+    .discord-text {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      line-height: 1.25;
+    }
+
+    .discord-text strong {
+      font-size: 16px;
+    }
+
+    .discord-text span {
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-top: 6px;
+      padding-left: 4px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--emerald);
+      border-radius: 16px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .card.global {
+      border-left-color: var(--blue);
+    }
+
+    .card.ios {
+      border-left-color: var(--amber);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .card-desc {
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .badge {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    .card.global .badge {
+      background: rgba(56, 189, 248, 0.15);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.3);
+    }
+
+    .card.ios .badge {
+      background: rgba(245, 158, 11, 0.15);
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-dl {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--emerald);
+      color: #052e22;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-dl:hover {
+      background: var(--emerald-hover);
+      color: #ecfdf5;
+    }
+
+    .card.global .btn-dl {
+      background: #0ea5e9;
+      color: #082f49;
+    }
+
+    .card.global .btn-dl:hover {
+      background: #0284c7;
+      color: #f0f9ff;
+    }
+
+    .card.ios .btn-dl {
+      background: #f59e0b;
+      color: #451a03;
+    }
+
+    .card.ios .btn-dl:hover {
+      background: #d97706;
+      color: #fffbeb;
+    }
+
+    .btn-dl:active,
+    .btn-copy:active {
+      transform: scale(0.97);
+    }
+
+    .btn-copy {
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-copy:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .note {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .note a {
+      color: #a5b4fc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #6b7280;
+      padding-top: 6px;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(16px);
+      background: #111827;
+      color: #f9fafb;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">TR</div>
+      <h1>TANH ROBLOX <span class="star">&#9733;</span></h1>
+      <p class="subtitle">Kho tải Delta X chính thức &amp; cộng đồng hỗ trợ</p>
+    </header>
+
+    <a class="discord-btn" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+      </svg>
+      <div class="discord-text">
+        <strong>Gia nhập Discord Tanh Roblox</strong>
+        <span>Nhận script, bypass key &amp; báo cập nhật mới</span>
+      </div>
+    </a>
+
+    <p class="section-title">Chọn phiên bản Delta X cần tải</p>
+
+    <section class="card">
+      <div class="card-top">
+        <div>
+          <h2 class="card-title">Delta X VNG 2750</h2>
+          <p class="card-desc">Bản Android Việt Nam (VNG) • Nguồn Zufile</p>
+        </div>
+        <span class="badge">APK • VNG</span>
+      </div>
+      <div class="actions">
+        <a class="btn-dl" href="https://zufile.com/f/INTA1abget" target="_blank" rel="noopener noreferrer">Tải Delta VNG</a>
+        <button class="btn-copy" type="button" data-url="https://zufile.com/f/INTA1abget">Sao chép</button>
+      </div>
+    </section>
+
+    <section class="card global">
+      <div class="card-top">
+        <div>
+          <h2 class="card-title">Delta X Global (Mới nhất)</h2>
+          <p class="card-desc">Bản Android Quốc tế • Trang tải chính thức</p>
+        </div>
+        <span class="badge">APK • Global</span>
+      </div>
+      <div class="actions">
+        <a class="btn-dl" href="https://delta.filenetwork.vip/android.html" target="_blank" rel="noopener noreferrer">Tải Delta Global</a>
+        <button class="btn-copy" type="button" data-url="https://delta.filenetwork.vip/android.html">Sao chép</button>
+      </div>
+    </section>
+
+    <section class="card ios">
+      <div class="card-top">
+        <div>
+          <h2 class="card-title">Delta X iOS 2.750.2046</h2>
+          <p class="card-desc">File cài đặt cho iPhone / iPad • Tải trực tiếp</p>
+        </div>
+        <span class="badge">IPA • iOS</span>
+      </div>
+      <div class="actions">
+        <a class="btn-dl" href="https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa" target="_blank" rel="noopener noreferrer">Tải file IPA</a>
+        <button class="btn-copy" type="button" data-url="https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa">Sao chép</button>
+      </div>
+    </section>
+
+    <p class="note">
+      Link tải lỗi hoặc cần hướng dẫn cài đặt?
+      <a href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Vào Discord Tanh Roblox</a> để báo admin hỗ trợ nhé.
+    </p>
+
+    <footer>&copy; 2026 Tanh Roblox</footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Đã sao chép link!</div>
+
+  <script>
+    const toast = document.getElementById("toast");
+    let timer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    async function copyText(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("Đã sao chép link!");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("Đã sao chép link!");
+        } catch {
+          showToast("Không sao chép được, hãy chạm giữ nút tải.");
+        }
+        document.body.removeChild(ta);
+      }
+    }
+
+    document.querySelectorAll(".btn-copy").forEach((btn) => {
+      btn.addEventListener("click", () => copyText(btn.dataset.url));
+    });
+  </script>
+</body>
+</html>
