@@ -1,430 +1,474 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-theme="cyber">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tanh Roblox — Tải Delta X &amp; Gia nhập Discord</title>
-  <meta name="description" content="Trang tải chính thức Delta X (VNG, Global, iOS IPA) của Tanh Roblox. Tham gia Discord để nhận script, bypass key và cập nhật mới nhất." />
-  <meta property="og:title" content="Tanh Roblox ★ — Kho tải Delta X" />
-  <meta property="og:description" content="Tải nhanh Delta X VNG, Global &amp; iOS IPA và gia nhập cộng đồng Discord Tanh Roblox." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#0b0f17" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310b981'/%3E%3Cpath d='M32 14l5.2 10.6 11.7 1.7-8.5 8.2 2 11.7L32 40.7 21.6 46.2l2-11.7-8.5-8.2 11.7-1.7z' fill='%230b0f17'/%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --bg: #0b0f17;
-      --card: rgba(20, 26, 38, 0.88);
-      --border: rgba(255, 255, 255, 0.08);
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --emerald: #10b981;
-      --emerald-hover: #059669;
-      --discord: #5865f2;
-      --discord-hover: #4752c4;
-      --blue: #38bdf8;
-      --amber: #f59e0b;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 15% 10%, rgba(88, 101, 242, 0.2), transparent 40%),
-        radial-gradient(circle at 85% 90%, rgba(16, 185, 129, 0.16), transparent 45%);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 28px 16px 40px;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 460px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .header {
-      text-align: center;
-      padding: 12px 8px 4px;
-    }
-
-    .logo {
-      width: 68px;
-      height: 68px;
-      margin: 0 auto 14px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #10b981, #047857);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 26px;
-      color: #061410;
-      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.28);
-      letter-spacing: -1px;
-    }
-
-    h1 {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: 0.3px;
-    }
-
-    h1 .star {
-      color: #fbbf24;
-    }
-
-    .subtitle {
-      margin-top: 6px;
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.45;
-    }
-
-    .discord-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      background: var(--discord);
-      color: #fff;
-      text-decoration: none;
-      padding: 15px 18px;
-      border-radius: 16px;
-      font-weight: 700;
-      box-shadow: 0 8px 24px rgba(88, 101, 242, 0.32);
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-
-    .discord-btn:hover {
-      background: var(--discord-hover);
-    }
-
-    .discord-btn:active {
-      transform: scale(0.98);
-    }
-
-    .discord-text {
-      display: flex;
-      flex-direction: column;
-      text-align: left;
-      line-height: 1.25;
-    }
-
-    .discord-text strong {
-      font-size: 16px;
-    }
-
-    .discord-text span {
-      font-size: 12px;
-      font-weight: 500;
-      opacity: 0.9;
-    }
-
-    .section-title {
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: var(--muted);
-      margin-top: 6px;
-      padding-left: 4px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--emerald);
-      border-radius: 16px;
-      padding: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      backdrop-filter: blur(8px);
-    }
-
-    .card.global {
-      border-left-color: var(--blue);
-    }
-
-    .card.ios {
-      border-left-color: var(--amber);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .card-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .card-desc {
-      margin-top: 3px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .badge {
-      flex-shrink: 0;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.16);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.3);
-    }
-
-    .card.global .badge {
-      background: rgba(56, 189, 248, 0.15);
-      color: #7dd3fc;
-      border-color: rgba(56, 189, 248, 0.3);
-    }
-
-    .card.ios .badge {
-      background: rgba(245, 158, 11, 0.15);
-      color: #fcd34d;
-      border-color: rgba(245, 158, 11, 0.3);
-    }
-
-    .actions {
-      display: flex;
-      gap: 8px;
-    }
-
-    .btn-dl {
-      flex: 1;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 14px;
-      border-radius: 12px;
-      background: var(--emerald);
-      color: #052e22;
-      font-weight: 700;
-      font-size: 14px;
-      text-decoration: none;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-
-    .btn-dl:hover {
-      background: var(--emerald-hover);
-      color: #ecfdf5;
-    }
-
-    .card.global .btn-dl {
-      background: #0ea5e9;
-      color: #082f49;
-    }
-
-    .card.global .btn-dl:hover {
-      background: #0284c7;
-      color: #f0f9ff;
-    }
-
-    .card.ios .btn-dl {
-      background: #f59e0b;
-      color: #451a03;
-    }
-
-    .card.ios .btn-dl:hover {
-      background: #d97706;
-      color: #fffbeb;
-    }
-
-    .btn-dl:active,
-    .btn-copy:active {
-      transform: scale(0.97);
-    }
-
-    .btn-copy {
-      padding: 11px 13px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-      white-space: nowrap;
-    }
-
-    .btn-copy:hover {
-      background: rgba(255, 255, 255, 0.1);
-    }
-
-    .note {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 14px;
-      font-size: 12.5px;
-      color: var(--muted);
-      line-height: 1.5;
-      text-align: center;
-    }
-
-    .note a {
-      color: #a5b4fc;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: #6b7280;
-      padding-top: 6px;
-    }
-
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 24px;
-      transform: translateX(-50%) translateY(16px);
-      background: #111827;
-      color: #f9fafb;
-      border: 1px solid rgba(16, 185, 129, 0.45);
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease;
-    }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tanh Roblox — Cổng tải Delta X & Cộng đồng Discord</title>
+<meta name="description" content="Trang tải chính thức Delta X (VNG, Global, iOS IPA) của Tanh Roblox — cập nhật qua TanhBot & hỗ trợ trực tiếp trên Discord Tanhh RobloxVN." />
+<meta property="og:title" content="Tanh Roblox — Kho tải Delta X VIP" />
+<meta property="og:description" content="Tải nhanh Delta X VNG, Global & iOS IPA mới nhất." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#060913" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23060913'/%3E%3Cpath d='M16 18h32l-4 9H36v21h-8V27h-8z' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+:root, [data-theme="cyber"] {
+  --bg: #060913; --surface: rgba(13, 19, 36, 0.72); --surface-strong: rgba(15, 22, 42, 0.9);
+  --border: rgba(255, 255, 255, 0.09); --border-glow: rgba(0, 229, 255, 0.4);
+  --text: #f3f6ff; --muted: #98a4c0; --p: #00e5ff; --s: #8b5cf6; --ok: #10b981;
+  --discord: #5865f2; --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+[data-theme="gold"] {
+  --bg: #090806; --surface: rgba(24, 20, 14, 0.76); --surface-strong: rgba(30, 24, 16, 0.92);
+  --border: rgba(245, 197, 66, 0.16); --border-glow: rgba(245, 197, 66, 0.5);
+  --text: #fff9ec; --muted: #c2b293; --p: #f5c542; --s: #ff8c1a; --ok: #34d399;
+}
+[data-theme="crimson"] {
+  --bg: #0b0609; --surface: rgba(28, 12, 20, 0.74); --surface-strong: rgba(34, 14, 24, 0.92);
+  --border: rgba(255, 46, 99, 0.18); --border-glow: rgba(255, 46, 99, 0.5);
+  --text: #fff2f6; --muted: #c59aa9; --p: #ff2e63; --s: #a855f7; --ok: #2dd4bf;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; line-height: 1.6; -webkit-tap-highlight-color: transparent; }
+#bgCanvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+.bg-glow { position: fixed; inset: 0; z-index: 0; pointer-events: none; transition: background 0.5s ease; background: radial-gradient(600px circle at 12% 10%, color-mix(in srgb, var(--p) 18%, transparent), transparent 60%), radial-gradient(680px circle at 88% 22%, color-mix(in srgb, var(--s) 18%, transparent), transparent 62%), radial-gradient(560px circle at 50% 92%, color-mix(in srgb, var(--p) 10%, transparent), transparent 65%); }
+.wrap { width: min(1200px, calc(100% - 40px)); margin: 0 auto; position: relative; z-index: 2; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+.intro { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden; }
+.intro.hidden { display: none; }
+.intro-half { position: absolute; left: 0; right: 0; height: 50.5%; background: #04060d; transition: transform 0.75s cubic-bezier(0.77, 0, 0.175, 1); }
+.intro-half.top { top: 0; border-bottom: 1px solid color-mix(in srgb, var(--p) 35%, transparent); }
+.intro-half.bot { bottom: 0; border-top: 1px solid color-mix(in srgb, var(--s) 35%, transparent); }
+.intro.open .intro-half.top { transform: translateY(-102%); }
+.intro.open .intro-half.bot { transform: translateY(102%); }
+.intro.open { pointer-events: none; }
+.intro-core { position: relative; z-index: 2; text-align: center; transition: opacity 0.35s ease, transform 0.45s ease; padding: 24px; }
+.intro.open .intro-core { opacity: 0; transform: scale(1.12); }
+.intro-ring { width: 112px; height: 112px; margin: 0 auto 20px; position: relative; display: grid; place-items: center; }
+.intro-ring::before, .intro-ring::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid transparent; border-top-color: var(--p); border-right-color: var(--s); animation: spin 1.6s linear infinite; }
+.intro-ring::after { inset: 10px; border-top-color: transparent; border-bottom-color: var(--p); border-left-color: var(--s); animation-direction: reverse; animation-duration: 2.2s; }
+.intro-title { font-family: "Space Grotesk", "Be Vietnam Pro", sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 0.5px; background: linear-gradient(90deg, #fff, var(--p), var(--s)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.intro-bar { width: 210px; height: 4px; border-radius: 99px; margin: 16px auto 10px; background: rgba(255,255,255,0.1); overflow: hidden; }
+.intro-fill { height: 100%; width: 0%; border-radius: 99px; background: linear-gradient(90deg, var(--p), var(--s)); transition: width 0.08s linear; }
+.intro-pct { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.intro-skip { margin-top: 18px; background: rgba(255,255,255,0.06); color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: 6px 14px; font-size: 12px; }
+.intro-skip:hover { color: var(--text); border-color: var(--border-glow); }
+.nav-wrap { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); background: color-mix(in srgb, var(--bg) 72%, transparent); border-bottom: 1px solid var(--border); }
+nav { height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 18px; letter-spacing: -0.3px; }
+.brand-mark { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, color-mix(in srgb, var(--p) 25%, #0a1020), color-mix(in srgb, var(--s) 28%, #0a1020)); border: 1px solid var(--border-glow); box-shadow: 0 0 22px color-mix(in srgb, var(--p) 28%, transparent); }
+.nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.nav-links a:hover, .nav-links a.active { color: var(--text); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.theme-dots { display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 99px; border: 1px solid var(--border); background: rgba(255,255,255,0.03); }
+.theme-btn { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; padding: 0; transition: transform 0.2s, border-color 0.2s; }
+.theme-btn[data-set-theme="cyber"] { background: linear-gradient(135deg, #00e5ff, #8b5cf6); }
+.theme-btn[data-set-theme="gold"] { background: linear-gradient(135deg, #f5c542, #ff8c1a); }
+.theme-btn[data-set-theme="crimson"] { background: linear-gradient(135deg, #ff2e63, #a855f7); }
+.theme-btn.active { border-color: #fff; transform: scale(1.12); }
+.icon-pill { border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--text); border-radius: 99px; padding: 7px 12px; font-size: 12px; font-weight: 600; transition: border-color 0.2s, background 0.2s; }
+.icon-pill:hover { border-color: var(--border-glow); background: rgba(255,255,255,0.08); }
+section { padding: 80px 0; position: relative; z-index: 2; }
+.hero { padding: 78px 0 66px; }
+.hero-grid { display: grid; grid-template-columns: 1.18fr 0.82fr; gap: 40px; align-items: center; }
+.status-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 99px; font-size: 12.5px; font-weight: 600; color: var(--ok); background: color-mix(in srgb, var(--ok) 11%, transparent); border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent); margin-bottom: 20px; }
+.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 70%, transparent); animation: pulse 2s infinite; }
+.hero h1 { font-family: "Space Grotesk", "Be Vietnam Pro", sans-serif; font-size: clamp(34px, 5vw, 56px); line-height: 1.12; font-weight: 700; letter-spacing: -1px; margin-bottom: 18px; }
+.grad-text { background: linear-gradient(95deg, var(--p), var(--s), var(--p)); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 5s linear infinite; }
+.hero p.lead { color: var(--muted); font-size: clamp(15px, 1.8vw, 17.5px); max-width: 560px; margin-bottom: 28px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 22px; border-radius: 14px; font-weight: 700; font-size: 14.5px; border: 1px solid transparent; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; position: relative; overflow: hidden; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: linear-gradient(135deg, var(--p), var(--s)); color: #050811; box-shadow: 0 10px 30px color-mix(in srgb, var(--p) 28%, transparent); }
+[data-theme="crimson"] .btn-primary { color: #fff; }
+.btn-primary::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,0.45) 50%, transparent 70%); transform: translateX(-100%); animation: sweep 3.8s infinite; }
+.btn-ghost { background: var(--surface); border-color: var(--border); color: var(--text); backdrop-filter: blur(10px); }
+.btn-ghost:hover { border-color: var(--border-glow); }
+.btn-discord { background: var(--discord); color: #fff; box-shadow: 0 10px 28px rgba(88, 101, 242, 0.38); }
+.btn-discord:hover { background: #4752c4; }
+.stats-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; max-width: 520px; }
+.stat { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; backdrop-filter: blur(12px); }
+.stat strong { display: block; font-size: 20px; font-weight: 800; color: var(--text); }
+.stat span { font-size: 12px; color: var(--muted); }
+.sync-card { background: var(--surface); border: 1px solid var(--border-glow); border-radius: 24px; padding: 26px; backdrop-filter: blur(20px); box-shadow: var(--shadow); position: relative; overflow: hidden; }
+.sync-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.sync-head span { font-size: 12px; color: var(--p); font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; }
+.sync-list { display: flex; flex-direction: column; gap: 12px; }
+.sync-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); }
+.sync-item b { font-size: 14px; display: block; }
+.sync-item small { font-size: 12px; color: var(--muted); }
+.tag { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--p) 40%, transparent); color: var(--p); background: color-mix(in srgb, var(--p) 10%, transparent); white-space: nowrap; }
+.tag.ios { border-color: color-mix(in srgb, var(--s) 45%, transparent); color: #d8b4fe; background: color-mix(in srgb, var(--s) 12%, transparent); }
+.sec-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 34px; }
+.eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; color: var(--p); margin-bottom: 8px; display: block; }
+.sec-head h2 { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.2; font-weight: 800; letter-spacing: -0.6px; }
+.sec-sub { color: var(--muted); font-size: 15px; max-width: 540px; margin-top: 8px; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filter-btn { padding: 9px 16px; border-radius: 99px; font-size: 13px; font-weight: 600; color: var(--muted); background: var(--surface); border: 1px solid var(--border); transition: all 0.2s; }
+.filter-btn.active, .filter-btn:hover { color: var(--text); border-color: var(--border-glow); background: color-mix(in srgb, var(--p) 14%, transparent); }
+.dl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.dl-card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 26px; backdrop-filter: blur(18px); display: flex; flex-direction: column; gap: 18px; position: relative; overflow: hidden; transition: border-color 0.25s, box-shadow 0.25s, transform 0.2s ease; will-change: transform; }
+.dl-card.hidden { display: none; }
+.dl-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--p), var(--s), transparent); opacity: 0.7; }
+.dl-card:hover { border-color: var(--border-glow); box-shadow: 0 22px 50px rgba(0,0,0,0.45); }
+.dl-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.dl-icon { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: linear-gradient(135deg, color-mix(in srgb, var(--p) 22%, #0a1020), color-mix(in srgb, var(--s) 22%, #0a1020)); border: 1px solid var(--border-glow); color: var(--p); }
+.dl-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 4px; }
+.dl-card p { font-size: 13.5px; color: var(--muted); }
+.dl-meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--muted); }
+.dl-meta span { padding: 4px 10px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); }
+.dl-actions { display: flex; gap: 10px; margin-top: auto; }
+.dl-actions .btn-primary { flex: 1; }
+.copy-btn { width: 46px; height: 46px; border-radius: 14px; border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--text); display: grid; place-items: center; transition: border-color 0.2s, background 0.2s; flex-shrink: 0; }
+.copy-btn:hover { border-color: var(--border-glow); background: rgba(255,255,255,0.09); }
+.feat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.feat { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px; backdrop-filter: blur(14px); }
+.feat-ico { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--p) 12%, transparent); color: var(--p); margin-bottom: 14px; font-size: 18px; border: 1px solid color-mix(in srgb, var(--p) 25%, transparent); }
+.feat h4 { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; }
+.feat p { font-size: 13px; color: var(--muted); }
+.guide-panel { display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.guide-panel.active { display: grid; }
+.step-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px; backdrop-filter: blur(14px); }
+.step-num { font-family: "Space Grotesk", sans-serif; font-size: 13px; font-weight: 700; color: var(--p); margin-bottom: 10px; display: inline-block; }
+.step-card h4 { font-size: 16px; margin-bottom: 6px; }
+.step-card p { font-size: 13.5px; color: var(--muted); }
+.discord-box { position: relative; border-radius: 28px; padding: 2px; overflow: hidden; background: conic-gradient(from var(--ang, 0deg), var(--discord), var(--p), var(--s), var(--discord)); animation: rotateBorder 6s linear infinite; }
+@property --ang { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+.discord-inner { background: var(--surface-strong); border-radius: 26px; padding: 40px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; align-items: center; }
+.discord-inner h2 { font-size: clamp(24px, 3vw, 34px); margin-bottom: 10px; font-weight: 800; }
+.discord-inner p { color: var(--muted); font-size: 15px; max-width: 560px; }
+.discord-actions { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.faq-list { display: grid; gap: 12px; }
+details { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 18px 22px; backdrop-filter: blur(14px); }
+details[open] { border-color: var(--border-glow); }
+summary { cursor: pointer; list-style: none; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 20px; color: var(--p); transition: transform 0.2s; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { color: var(--muted); font-size: 14px; margin-top: 12px; }
+footer { border-top: 1px solid var(--border); padding: 44px 0 54px; background: rgba(0, 0, 0, 0.25); position: relative; z-index: 2; }
+.foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 28px; margin-bottom: 28px; }
+.foot-col h5 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--text); margin-bottom: 12px; }
+.foot-col a { display: block; font-size: 13.5px; color: var(--muted); margin-bottom: 8px; }
+.foot-col a:hover { color: var(--p); }
+.foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
+.toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 16px); background: var(--surface-strong); color: var(--text); border: 1px solid var(--border-glow); padding: 11px 20px; border-radius: 99px; font-size: 13.5px; font-weight: 600; box-shadow: 0 12px 32px rgba(0,0,0,0.5); z-index: 9998; opacity: 0; pointer-events: none; transition: opacity 0.25s, transform 0.25s; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 65%, transparent); } 70% { box-shadow: 0 0 0 10px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+@keyframes shine { to { background-position: 200% center; } }
+@keyframes sweep { 0%, 60% { transform: translateX(-110%); } 100% { transform: translateX(130%); } }
+@keyframes rotateBorder { to { --ang: 360deg; } }
+@media (max-width: 960px) { .hero-grid, .dl-grid, .guide-panel { grid-template-columns: 1fr; } .feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .discord-inner { grid-template-columns: 1fr; padding: 28px; } }
+@media (max-width: 820px) { .nav-links { display: none; } .foot-grid { grid-template-columns: 1fr; } section { padding: 56px 0; } .hero { padding: 48px 0 42px; } }
+@media (max-width: 520px) { .wrap { width: calc(100% - 28px); } .feat-grid { grid-template-columns: 1fr; } .stats-row { grid-template-columns: repeat(3, 1fr); gap: 8px; } .stat { padding: 12px 10px; } .stat strong { font-size: 16px; } .icon-pill span { display: none; } }
+@media (prefers-reduced-motion: reduce) { .intro { display: none !important; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+</style>
 </head>
 <body>
-  <main class="container">
-    <header class="header">
-      <div class="logo">TR</div>
-      <h1>TANH ROBLOX <span class="star">&#9733;</span></h1>
-      <p class="subtitle">Kho tải Delta X chính thức &amp; cộng đồng hỗ trợ</p>
-    </header>
-
-    <a class="discord-btn" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-half top"></div>
+  <div class="intro-half bot"></div>
+  <div class="intro-core">
+    <div class="intro-ring">
+      <svg width="46" height="46" viewBox="0 0 64 64" fill="none">
+        <path d="M12 16h40l-5 11H37v25H27V27H17z" fill="url(#ig)"/>
+        <defs><linearGradient id="ig" x1="12" y1="16" x2="52" y2="52"><stop stop-color="var(--p)"/><stop offset="1" stop-color="var(--s)"/></linearGradient></defs>
       </svg>
-      <div class="discord-text">
-        <strong>Gia nhập Discord Tanh Roblox</strong>
-        <span>Nhận script, bypass key &amp; báo cập nhật mới</span>
-      </div>
+    </div>
+    <div class="intro-title">TANH ROBLOX</div>
+    <div class="intro-bar"><div class="intro-fill" id="introFill"></div></div>
+    <div class="intro-pct" id="introPct">0%</div>
+    <button type="button" class="intro-skip" id="introSkip">Bỏ qua</button>
+  </div>
+</div>
+<div class="nav-wrap">
+  <nav class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">
+        <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
+          <path d="M10 14h44l-5 12H37v26H27V26H15z" fill="url(#lg)"/>
+          <defs><linearGradient id="lg" x1="10" y1="14" x2="54" y2="52"><stop stop-color="var(--p)"/><stop offset="1" stop-color="var(--s)"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span>Tanh Roblox</span>
     </a>
-
-    <p class="section-title">Chọn phiên bản Delta X cần tải</p>
-
-    <section class="card">
-      <div class="card-top">
-        <div>
-          <h2 class="card-title">Delta X VNG 2750</h2>
-          <p class="card-desc">Bản Android Việt Nam (VNG) • Nguồn Zufile</p>
+    <div class="nav-links">
+      <a href="#downloads">Tải xuống</a>
+      <a href="#features">Tính năng</a>
+      <a href="#guide">Hướng dẫn</a>
+      <a href="#faq">Hỏi đáp</a>
+    </div>
+    <div class="nav-actions">
+      <div class="theme-dots" role="group" aria-label="Đổi chủ đề">
+        <button class="theme-btn active" type="button" data-set-theme="cyber" title="Neon Cyber"></button>
+        <button class="theme-btn" type="button" data-set-theme="gold" title="Black Gold"></button>
+        <button class="theme-btn" type="button" data-set-theme="crimson" title="Crimson"></button>
+      </div>
+      <button class="icon-pill" type="button" id="replayIntro" title="Xem lại Intro">↻ <span>Intro</span></button>
+    </div>
+  </nav>
+</div>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="status-pill"><span class="pulse"></span> Hoạt động • Đồng bộ TanhBot 24/7</div>
+        <h1>Cổng tải <span class="grad-text">Delta X</span><br/>nhanh, gọn & chuẩn nhất</h1>
+        <p class="lead">Tập hợp đầy đủ phiên bản VNG, Global và iOS IPA mới nhất cho cộng đồng Tanh Roblox. Một chạm tải ngay, copy link tiện lợi, hỗ trợ trực tiếp tại Discord.</p>
+        <div class="hero-ctas">
+          <a href="#downloads" class="btn btn-primary">↓ Tải Delta X ngay</a>
+          <a data-link="discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer" class="btn btn-discord">Gia nhập Discord</a>
         </div>
-        <span class="badge">APK • VNG</span>
-      </div>
-      <div class="actions">
-        <a class="btn-dl" href="https://zufile.com/f/INTA1abget" target="_blank" rel="noopener noreferrer">Tải Delta VNG</a>
-        <button class="btn-copy" type="button" data-url="https://zufile.com/f/INTA1abget">Sao chép</button>
-      </div>
-    </section>
-
-    <section class="card global">
-      <div class="card-top">
-        <div>
-          <h2 class="card-title">Delta X Global (Mới nhất)</h2>
-          <p class="card-desc">Bản Android Quốc tế • Trang tải chính thức</p>
+        <div class="stats-row">
+          <div class="stat"><strong>30 phút</strong><span>Chu kỳ cập nhật</span></div>
+          <div class="stat"><strong>3 bản</strong><span>VNG / Global / iOS</span></div>
+          <div class="stat"><strong>24/7</strong><span>Hỗ trợ Discord</span></div>
         </div>
-        <span class="badge">APK • Global</span>
       </div>
-      <div class="actions">
-        <a class="btn-dl" href="https://delta.filenetwork.vip/android.html" target="_blank" rel="noopener noreferrer">Tải Delta Global</a>
-        <button class="btn-copy" type="button" data-url="https://delta.filenetwork.vip/android.html">Sao chép</button>
-      </div>
-    </section>
-
-    <section class="card ios">
-      <div class="card-top">
-        <div>
-          <h2 class="card-title">Delta X iOS 2.750.2046</h2>
-          <p class="card-desc">File cài đặt cho iPhone / iPad • Tải trực tiếp</p>
+      <aside class="sync-card reveal">
+        <div class="sync-head">
+          <span>TanhBot Sync Engine</span>
+          <div class="status-pill" style="margin:0;padding:4px 10px;font-size:11px"><span class="pulse"></span> Online</div>
         </div>
-        <span class="badge">IPA • iOS</span>
+        <div class="sync-list">
+          <div class="sync-item"><div><b>Delta X VNG</b><small>Bản Android cho Roblox VNG</small></div><span class="tag">Android</span></div>
+          <div class="sync-item"><div><b>Delta X Global</b><small>Bản Android quốc tế mới nhất</small></div><span class="tag">Android</span></div>
+          <div class="sync-item"><div><b>Delta X iOS</b><small>Tệp cài đặt IPA trực tiếp</small></div><span class="tag ios">IPA</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section id="downloads">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Trung tâm tải xuống</span>
+          <h2>Chọn phiên bản phù hợp</h2>
+          <p class="sec-sub">Tất cả đường dẫn tải đều sẵn sàng. Bấm nút sao chép nếu bạn muốn gửi nhanh cho bạn bè.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Lọc nền tảng">
+          <button class="filter-btn active" type="button" data-filter="all">Tất cả (3)</button>
+          <button class="filter-btn" type="button" data-filter="android">Android (2)</button>
+          <button class="filter-btn" type="button" data-filter="ios">iOS (1)</button>
+        </div>
       </div>
-      <div class="actions">
-        <a class="btn-dl" href="https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa" target="_blank" rel="noopener noreferrer">Tải file IPA</a>
-        <button class="btn-copy" type="button" data-url="https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa">Sao chép</button>
+      <div class="dl-grid">
+        <article class="dl-card reveal" data-os="android">
+          <div class="dl-top">
+            <div class="dl-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 3 21 19 3 19 12 3"/><polygon points="12 9 16 17 8 17 12 9"/></svg></div>
+            <span class="tag">Android • VNG</span>
+          </div>
+          <div><h3>Delta X VNG</h3><p>Dành cho người chơi sử dụng ứng dụng Roblox VNG tại Việt Nam.</p></div>
+          <div class="dl-meta"><span>APK</span><span>Tải nhanh</span><span>Mới nhất</span></div>
+          <div class="dl-actions">
+            <a data-link="vng" href="https://zufile.com/f/INTA1abget" target="_blank" rel="noopener noreferrer" class="btn btn-primary">↓ Tải xuống</a>
+            <button class="copy-btn" type="button" data-copy="vng" aria-label="Sao chép link Delta X VNG" title="Sao chép link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+          </div>
+        </article>
+        <article class="dl-card reveal" data-os="android">
+          <div class="dl-top">
+            <div class="dl-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+            <span class="tag">Android • Global</span>
+          </div>
+          <div><h3>Delta X Global</h3><p>Phiên bản quốc tế cập nhật liên tục theo bản Roblox mới.</p></div>
+          <div class="dl-meta"><span>APK</span><span>Quốc tế</span><span>Đồng bộ TanhBot</span></div>
+          <div class="dl-actions">
+            <a data-link="global" href="https://delta.filenetwork.vip/android.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">↓ Tải xuống</a>
+            <button class="copy-btn" type="button" data-copy="global" aria-label="Sao chép link Delta X Global" title="Sao chép link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+          </div>
+        </article>
+        <article class="dl-card reveal" data-os="ios">
+          <div class="dl-top">
+            <div class="dl-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+            <span class="tag ios">iOS • IPA</span>
+          </div>
+          <div><h3>Delta X iOS</h3><p>File IPA dành cho iPhone/iPad cài qua Sideloadly, Scarlet hoặc ESign.</p></div>
+          <div class="dl-meta"><span>IPA</span><span>iPhone / iPad</span><span>Direct Link</span></div>
+          <div class="dl-actions">
+            <a data-link="ios" href="https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">↓ Tải xuống</a>
+            <button class="copy-btn" type="button" data-copy="ios" aria-label="Sao chép link Delta X iOS" title="Sao chép link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+          </div>
+        </article>
       </div>
-    </section>
-
-    <p class="note">
-      Link tải lỗi hoặc cần hướng dẫn cài đặt?
-      <a href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Vào Discord Tanh Roblox</a> để báo admin hỗ trợ nhé.
-    </p>
-
-    <footer>&copy; 2026 Tanh Roblox</footer>
-  </main>
-
-  <div class="toast" id="toast" role="status" aria-live="polite">Đã sao chép link!</div>
-
-  <script>
-    const toast = document.getElementById("toast");
-    let timer;
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(timer);
-      timer = setTimeout(() => toast.classList.remove("show"), 1800);
+    </div>
+  </section>
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head reveal"><div><span class="eyebrow">Điểm nổi bật</span><h2>Vì sao dùng trang Tanh Roblox?</h2></div></div>
+      <div class="feat-grid">
+        <div class="feat reveal"><div class="feat-ico">⚡</div><h4>Tự động đồng bộ</h4><p>TanhBot tự kiểm tra và cập nhật phiên bản Global / iOS định kỳ 30 phút.</p></div>
+        <div class="feat reveal"><div class="feat-ico">🎯</div><h4>Gọn & Không rối mắt</h4><p>Chỉ hiện đúng nút tải chính thức, tách bạch rõ ràng VNG, Global và iOS.</p></div>
+        <div class="feat reveal"><div class="feat-ico">📱</div><h4>Mượt trên mọi thiết bị</h4><p>Tối ưu hiển thị rộng rãi trên máy tính và gọn gàng khi mở trên điện thoại.</p></div>
+        <div class="feat reveal"><div class="feat-ico">💬</div><h4>Hỗ trợ cộng đồng</h4><p>Gặp lỗi cài đặt hay cần lấy key? Ghé Discord Tanhh RobloxVN để được trợ giúp.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><span class="eyebrow">Hướng dẫn cài đặt</span><h2>3 bước hoàn tất nhanh</h2></div>
+        <div class="filters">
+          <button class="filter-btn active" type="button" data-guide="android">Android</button>
+          <button class="filter-btn" type="button" data-guide="ios">iOS (IPA)</button>
+        </div>
+      </div>
+      <div class="guide-panel active" id="guide-android">
+        <div class="step-card reveal"><span class="step-num">BƯỚC 01</span><h4>Gỡ bản Roblox cũ</h4><p>Gỡ cài đặt Roblox gốc đang có trên máy để tránh lỗi xung đột chữ ký khi cài APK.</p></div>
+        <div class="step-card reveal"><span class="step-num">BƯỚC 02</span><h4>Tải & Cài đặt APK</h4><p>Chọn đúng bản VNG hoặc Global ở trên, mở file vừa tải và cấp quyền cài đặt từ trình duyệt.</p></div>
+        <div class="step-card reveal"><span class="step-num">BƯỚC 03</span><h4>Đăng nhập & Lấy key</h4><p>Mở ứng dụng, đăng nhập tài khoản rồi qua kênh <b>AUTO-BYPASS-KEY</b> trên Discord nếu cần hỗ trợ.</p></div>
+      </div>
+      <div class="guide-panel" id="guide-ios">
+        <div class="step-card"><span class="step-num">BƯỚC 01</span><h4>Tải tệp IPA</h4><p>Bấm nút tải tại thẻ <b>Delta X iOS</b> để lưu tệp <code>.ipa</code> về ứng dụng Tệp (Files).</p></div>
+        <div class="step-card"><span class="step-num">BƯỚC 02</span><h4>Ký và cài đặt</h4><p>Dùng ESign, Scarlet hoặc Sideloadly (trên máy tính) để ký và cài đặt tệp IPA lên máy.</p></div>
+        <div class="step-card"><span class="step-num">BƯỚC 03</span><h4>Tin cậy nhà phát triển</h4><p>Vào <b>Cài đặt → Cài đặt chung → Quản lý VPN & Thiết bị</b> để tin cậy chứng chỉ trước khi mở app.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="discord">
+    <div class="wrap">
+      <div class="discord-box reveal">
+        <div class="discord-inner">
+          <div>
+            <span class="eyebrow">Cộng đồng chính thức</span>
+            <h2>Gia nhập Discord Tanhh RobloxVN</h2>
+            <p>Cập nhật thông báo bản mới, giao lưu trade/script, lấy key nhanh tại kênh <b>AUTO-BYPASS-KEY</b> và nhận hỗ trợ trực tiếp từ admin.</p>
+          </div>
+          <div class="discord-actions">
+            <a data-link="discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer" class="btn btn-discord">Gia nhập Discord ngay</a>
+            <button type="button" class="btn btn-ghost copy-page-btn">Sao chép link trang web</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal"><div><span class="eyebrow">Hỏi đáp nhanh</span><h2>Một số câu hỏi thường gặp</h2></div></div>
+      <div class="faq-list">
+        <details><summary>Nên chọn bản Delta X VNG hay Global?</summary><p>Nếu bạn dùng tài khoản/server Việt Nam qua Roblox VNG thì chọn <b>Delta X VNG</b>; dùng Roblox quốc tế thì chọn <b>Delta X Global</b>.</p></details>
+        <details><summary>Cài file APK trên Android bị báo "Ứng dụng chưa được cài đặt"?</summary><p>Thường do còn bản Roblox cũ trên máy hoặc bộ nhớ trống chưa đủ. Hãy gỡ bản cũ, kiểm tra dung lượng trống rồi thử cài lại.</p></details>
+        <details><summary>Link tải lỗi hoặc báo phiên bản cũ thì làm sao?</summary><p>Hãy vào Discord <b>Tanhh RobloxVN</b> để kiểm tra thông báo cập nhật mới nhất hoặc nhắn kênh hỗ trợ để admin làm mới link.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col"><div class="brand" style="margin-bottom:10px">Tanh Roblox</div><p style="font-size:13.5px;color:var(--muted);max-width:340px">Cổng tổng hợp liên kết tải Delta X và kết nối cộng đồng Tanhh RobloxVN.</p></div>
+      <div class="foot-col"><h5>Điều hướng</h5><a href="#downloads">Tải xuống</a><a href="#features">Tính năng</a><a href="#guide">Hướng dẫn</a><a href="#faq">Hỏi đáp</a></div>
+      <div class="foot-col"><h5>Liên kết</h5><a data-link="discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Discord Tanhh RobloxVN</a><a href="#" class="copy-page-btn">Sao chép link trang</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Tanh Roblox</span><span>Đồng bộ cùng TanhBot</span></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const CONFIG = {
+  DEMO_MODE: false,
+  discord: "https://discord.gg/PeAUPK7hkY",
+  vng: "https://zufile.com/f/INTA1abget",
+  global: "https://delta.filenetwork.vip/android.html",
+  ios: "https://cdn.glopdelivery.com/file/Delta-2.750.2046.ipa"
+};
+const PALETTES = { cyber: { a: "0,229,255", b: "139,92,246" }, gold: { a: "245,197,66", b: "255,140,26" }, crimson: { a: "255,46,99", b: "168,85,247" } };
+let currentTheme = "cyber";
+try { const s = localStorage.getItem("tanh-theme"); if (s && PALETTES[s]) currentTheme = s; } catch {}
+const applyTheme = (t) => {
+  if (!PALETTES[t]) return;
+  currentTheme = t;
+  document.documentElement.setAttribute("data-theme", t);
+  document.querySelectorAll(".theme-btn").forEach((b) => b.classList.toggle("active", b.dataset.setTheme === t));
+  try { localStorage.setItem("tanh-theme", t); } catch {}
+};
+applyTheme(currentTheme);
+document.querySelectorAll(".theme-btn").forEach((b) => b.addEventListener("click", () => applyTheme(b.dataset.setTheme)));
+document.querySelectorAll("[data-link]").forEach((el) => { if (CONFIG[el.dataset.link]) el.href = CONFIG[el.dataset.link]; });
+const toastEl = document.getElementById("toast");
+let toastTimer;
+const showToast = (msg) => { toastEl.textContent = msg; toastEl.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200); };
+const copyText = async (txt) => {
+  try { await navigator.clipboard.writeText(txt); showToast("Đã sao chép link!"); }
+  catch {
+    const ta = document.createElement("textarea"); ta.value = txt; ta.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); showToast("Đã sao chép link!"); } catch { showToast("Không sao chép được."); }
+    ta.remove();
+  }
+};
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => copyText(CONFIG[b.dataset.copy] || location.href)));
+document.querySelectorAll(".copy-page-btn").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); copyText(location.href); }));
+document.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-filter]").forEach((x) => x.classList.remove("active")); b.classList.add("active");
+  const f = b.dataset.filter;
+  document.querySelectorAll(".dl-card").forEach((c) => c.classList.toggle("hidden", f !== "all" && c.dataset.os !== f));
+}));
+document.querySelectorAll("[data-guide]").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-guide]").forEach((x) => x.classList.remove("active")); b.classList.add("active");
+  document.querySelectorAll(".guide-panel").forEach((p) => p.classList.toggle("active", p.id === "guide-" + b.dataset.guide));
+}));
+if (window.matchMedia("(hover: hover)").matches) {
+  document.querySelectorAll(".dl-card").forEach((c) => {
+    c.addEventListener("mousemove", (e) => { const r = c.getBoundingClientRect(); c.style.transform = `perspective(900px) rotateY(${((e.clientX - r.left) / r.width - 0.5) * 8}deg) rotateX(${-((e.clientY - r.top) / r.height - 0.5) * 8}deg) translateY(-4px)`; });
+    c.addEventListener("mouseleave", () => { c.style.transform = ""; });
+  });
+}
+const intro = document.getElementById("intro"), introFill = document.getElementById("introFill"), introPct = document.getElementById("introPct");
+let introTimer;
+const closeIntro = () => { clearInterval(introTimer); intro.classList.add("open"); document.body.style.overflow = ""; setTimeout(() => intro.classList.add("hidden"), 780); };
+const runIntro = () => {
+  clearInterval(introTimer); intro.classList.remove("hidden", "open"); document.body.style.overflow = "hidden";
+  let p = 0; introFill.style.width = "0%"; introPct.textContent = "0%";
+  introTimer = setInterval(() => {
+    p += Math.random() * 14 + 8;
+    if (p >= 100) { introFill.style.width = "100%"; introPct.textContent = "100%"; clearInterval(introTimer); setTimeout(closeIntro, 180); return; }
+    introFill.style.width = p.toFixed(0) + "%"; introPct.textContent = p.toFixed(0) + "%";
+  }, 90);
+};
+document.getElementById("introSkip").addEventListener("click", closeIntro);
+document.getElementById("replayIntro").addEventListener("click", runIntro);
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) runIntro(); else intro.classList.add("hidden");
+const revEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold: 0.12 });
+  revEls.forEach((el) => io.observe(el));
+}
+setTimeout(() => revEls.forEach((el) => el.classList.add("in")), 1800);
+const canvas = document.getElementById("bgCanvas"), ctx = canvas.getContext("2d");
+let w = 0, h = 0, dpr = 1, gridOffset = 0;
+const pts = [], waves = [];
+const initCanvas = () => {
+  dpr = Math.min(window.devicePixelRatio || 1, 2); w = window.innerWidth; h = window.innerHeight;
+  canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); pts.length = 0;
+  for (let i = 0; i < (w < 640 ? 28 : 54); i++) pts.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - 0.5) * 0.45, vy: (Math.random() - 0.5) * 0.45, r: Math.random() * 1.8 + 0.8 });
+};
+initCanvas();
+window.addEventListener("resize", initCanvas);
+window.addEventListener("pointerdown", (e) => waves.push({ x: e.clientX, y: e.clientY, r: 4, a: 0.5 }));
+const draw = () => {
+  if (!document.hidden) {
+    const pal = PALETTES[currentTheme] || PALETTES.cyber; ctx.clearRect(0, 0, w, h);
+    const horizon = h * 0.62; gridOffset = (gridOffset + 0.5) % 40; ctx.strokeStyle = `rgba(${pal.a},0.075)`; ctx.lineWidth = 1;
+    for (let i = -8; i <= 8; i++) { ctx.beginPath(); ctx.moveTo(w / 2 + i * 48, horizon); ctx.lineTo(w / 2 + i * 240, h); ctx.stroke(); }
+    for (let y = horizon; y < h; y += 26) { const yy = y + (gridOffset * (y - horizon)) / (h - horizon || 1); ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(w, yy); ctx.stroke(); }
+    for (let i = 0; i < pts.length; i++) {
+      const p = pts[i]; p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
+      ctx.fillStyle = `rgba(${i % 2 ? pal.a : pal.b},0.65)`; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      for (let j = i + 1; j < pts.length; j++) { const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y); if (d < 115) { ctx.strokeStyle = `rgba(${pal.a},${(1 - d / 115) * 0.14})`; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); } }
     }
-
-    async function copyText(text) {
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast("Đã sao chép link!");
-      } catch {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try {
-          document.execCommand("copy");
-          showToast("Đã sao chép link!");
-        } catch {
-          showToast("Không sao chép được, hãy chạm giữ nút tải.");
-        }
-        document.body.removeChild(ta);
-      }
-    }
-
-    document.querySelectorAll(".btn-copy").forEach((btn) => {
-      btn.addEventListener("click", () => copyText(btn.dataset.url));
-    });
-  </script>
+    for (let i = waves.length - 1; i >= 0; i--) { const wv = waves[i]; wv.r += 4.5; wv.a -= 0.015; if (wv.a <= 0) { waves.splice(i, 1); continue; } ctx.strokeStyle = `rgba(${pal.a},${wv.a})`; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(wv.x, wv.y, wv.r, 0, Math.PI * 2); ctx.stroke(); }
+  }
+  requestAnimationFrame(draw);
+};
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(draw);
+</script>
 </body>
 </html>
