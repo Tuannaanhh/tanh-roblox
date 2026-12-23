@@ -170,6 +170,19 @@ footer { border-top: 1px solid var(--border); padding: 44px 0 54px; background: 
 @media (max-width: 520px) { .wrap { width: calc(100% - 28px); } .feat-grid { grid-template-columns: 1fr; } .stats-row { grid-template-columns: repeat(3, 1fr); gap: 8px; } .stat { padding: 12px 10px; } .stat strong { font-size: 16px; } .icon-pill span { display: none; } }
 @media (prefers-reduced-motion: reduce) { .intro { display: none !important; } *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
 </style>
+<style id="tanh-ui-polish">
+  button, .btn, a.btn, [role="button"] {
+    border-radius: 16px !important;
+    transition: all 0.25s cubic-bezier(0.16,1,0.3,1) !important;
+  }
+  button:hover, .btn:hover, a.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4) !important;
+  }
+  body {
+    padding-bottom: 60px !important;
+  }
+</style>
 </head>
 <body>
 <canvas id="bgCanvas" aria-hidden="true"></canvas>
