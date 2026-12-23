@@ -1,0 +1,84 @@
+name: Update APK Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link MediaFire hoac link tai APK truc tiep"
+        required: true
+        type: string
+      target_file:
+        description: "Ten file tren Release (giu co dinh)"
+        required: true
+        type: choice
+        default: "Delta.X.VNG.V2.750.apk"
+        options:
+          - "Delta.X.VNG.V2.750.apk"
+          - "Delta-Global.apk"
+      release_tag:
+        description: "Tag cua Release"
+        required: true
+        type: string
+        default: "Vng-1.01"
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tai APK va ghi de Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_URL: ${{ inputs.url }}
+          TARGET_FILE: ${{ inputs.target_file }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          SRC_URL=$(printf '%s' "$INPUT_URL" | sed -E 's/^[[:space:]]+//;s/[[:space:]]+$//;s/^[Hh][Tt][Tt][Pp][Ss]:\/\//https:\/\//;s/^[Hh][Tt][Tt][Pp]:\/\//http:\/\//')
+
+          if [[ ! "$SRC_URL" =~ ^https?:// ]]; then
+            echo "::error::Link khong hop le (phai bat dau bang http:// hoac https://)"
+            exit 1
+          fi
+
+          if ! gh release view "$RELEASE_TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::error::Khong tim thay Release tag $RELEASE_TAG"
+            exit 1
+          fi
+
+          DL_URL="$SRC_URL"
+          if [[ "$SRC_URL" =~ mediafire\.com/ ]]; then
+            echo "Dang boc link truc tiep tu MediaFire..."
+            PAGE=$(curl -fsSL -m 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" "$SRC_URL" || true)
+            MATCHES=$(printf '%s' "$PAGE" | grep -oE 'https?://download[0-9]*\.mediafire\.com/[^"'\'' <>]+' || true)
+            DIRECT=$(printf '%s\n' "$MATCHES" | tr -d '\r' | sed -n '1{s/&amp;/\&/g;p;}')
+            if [ -z "$DIRECT" ]; then
+              echo "::error::Khong boc duoc link tai truc tiep tu MediaFire (co the IP GitHub bi chan hoac link loi)."
+              exit 1
+            fi
+            DL_URL="$DIRECT"
+            echo "Da boc duoc link download MediaFire."
+          fi
+
+          OUT="/tmp/$TARGET_FILE"
+          curl -fSL --retry 2 --connect-timeout 20 -m 300 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
+            -o "$OUT" "$DL_URL"
+
+          SIZE=$(stat -c%s "$OUT")
+          echo "Dung luong tai ve: $SIZE bytes"
+          if [ "$SIZE" -lt 10485760 ]; then
+            echo "::error::File qua nho (<10 MB), co the dinh trang HTML thay vi APK!"
+            exit 1
+          fi
+
+          MAGIC=$(head -c 2 "$OUT" | od -An -tx1 | tr -d ' \n')
+          if [ "$MAGIC" != "504b" ]; then
+            echo "::error::File khong phai APK/ZIP hop le (magic=$MAGIC)."
+            exit 1
+          fi
+
+          gh release upload "$RELEASE_TAG" "$OUT" --clobber -R "$GITHUB_REPOSITORY"
+          echo "XONG! Da cap nhat $TARGET_FILE trong Release $RELEASE_TAG ($SIZE bytes)."
