@@ -546,6 +546,8 @@ html[data-ts-theme="black"] .ts-cart-badge { background: #fff; color: #000; }
   opacity: 0; pointer-events: none; z-index: 10000; transition: .2s ease; white-space: nowrap;
 }
 #tanh-shop-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+#shop{scroll-margin-top:76px;padding-top:8px;}
 </style>
 </head>
 <body>
@@ -595,7 +597,96 @@ html[data-ts-theme="black"] .ts-cart-badge { background: #fff; color: #000; }
   </nav>
 </div>
 <main id="top">
-  <section class="hero">
+  <!-- TANH_SHOP_START -->
+<section id="shop">
+  <div id="tanh-shop-wrap">
+    <div class="ts-tabs" role="tablist">
+      <button type="button" class="ts-tab active" data-ts-jump="#shop">Cửa hàng</button>
+      <button type="button" class="ts-tab" data-ts-jump="#download">Tải Client</button>
+      <a class="ts-tab" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Discord</a>
+    </div>
+
+    <div class="ts-head">
+      <div>
+        <p class="ts-eyebrow">TANH SHOP • BLOX FRUITS</p>
+        <h2 class="ts-title">Bảng giá Gamepass &amp; Trái vĩnh viễn</h2>
+        <p class="ts-sub">Chọn món, copy mã đơn và mở phòng giao dịch riêng với Admin trên Discord.</p>
+      </div>
+      <div class="ts-rate-pill">Tỷ giá: <b>1.000 R$ = 160k</b> (Rate 160)</div>
+    </div>
+
+    <div class="ts-search-row">
+      <svg class="ts-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input id="ts-search" class="ts-search" type="search" placeholder="Tìm sản phẩm (VD: Buddha, Kitsune, Dragon, 2x Mastery)...">
+    </div>
+
+    <div class="ts-filters" id="ts-filters">
+      <button type="button" class="ts-chip active" data-cat="all">Tất cả (31)</button>
+      <button type="button" class="ts-chip" data-cat="gamepass">Gamepass (7)</button>
+      <button type="button" class="ts-chip" data-cat="rare">Rare → Legendary (11)</button>
+      <button type="button" class="ts-chip" data-cat="mythical">Mythical (13)</button>
+    </div>
+
+    <div class="ts-grid" id="ts-grid"></div>
+  </div>
+</section>
+
+<div id="tanh-bottom-bar">
+  <div class="ts-theme-box">
+    <span class="ts-theme-label">Đổi màu Web (7 màu)</span>
+    <div class="ts-dots" id="ts-dots">
+      <button type="button" class="ts-dot" data-theme="blue" title="Xanh dương" style="background:#38bdf8"></button>
+      <button type="button" class="ts-dot" data-theme="purple" title="Tím" style="background:#a855f7"></button>
+      <button type="button" class="ts-dot" data-theme="green" title="Xanh lá" style="background:#10b981"></button>
+      <button type="button" class="ts-dot" data-theme="orange" title="Cam" style="background:#f97316"></button>
+      <button type="button" class="ts-dot" data-theme="pink" title="Hồng" style="background:#ec4899"></button>
+      <button type="button" class="ts-dot" data-theme="white" title="Trắng" style="background:#ffffff"></button>
+      <button type="button" class="ts-dot" data-theme="black" title="Đen" style="background:#0a0a0a"></button>
+    </div>
+  </div>
+  <div class="ts-nav-btns">
+    <button type="button" class="ts-bnav" id="ts-go-home" aria-label="Trang chủ">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Trang chủ</span>
+    </button>
+    <button type="button" class="ts-bnav" id="ts-go-reload" aria-label="Làm mới">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8m0-5v5h-5"/></svg>
+      <span>Làm mới</span>
+    </button>
+    <button type="button" class="ts-bnav" id="ts-open-cart" aria-label="Giỏ hàng">
+      <span class="ts-cart-badge" id="ts-cart-count">0</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+      <span>Giỏ hàng</span>
+    </button>
+  </div>
+</div>
+
+<div id="tanh-cart-modal" aria-hidden="true">
+  <div class="ts-modal-box">
+    <div class="ts-modal-hd">
+      <h3>🛒 Giỏ hàng &amp; Đặt đơn</h3>
+      <button type="button" class="ts-close" id="ts-close-cart">×</button>
+    </div>
+    <div id="ts-cart-items"></div>
+    <input id="ts-roblox-user" class="ts-input" type="text" placeholder="Tên tài khoản Roblox / ghi chú (không bắt buộc)">
+    <div class="ts-sum">
+      <div>
+        <div id="ts-order-code" style="font-size:12px;color:var(--ts-muted)">Mã đơn: --</div>
+        <div id="ts-total-robux" style="font-size:12px;color:var(--ts-muted)">Tổng Robux: 0 R$</div>
+      </div>
+      <b id="ts-total-vnd">0đ</b>
+    </div>
+    <div class="ts-modal-actions">
+      <button type="button" class="ts-btn-copy" id="ts-copy-order">Sao chép nội dung đơn hàng</button>
+      <a class="ts-btn-discord" id="ts-send-discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Copy đơn &amp; Mở Discord chốt đơn</a>
+    </div>
+  </div>
+</div>
+<div id="tanh-shop-toast"></div>
+<!-- TANH_SHOP_END -->
+<section class="hero">
     <div class="wrap hero-grid">
       <div>
         <div class="status-pill"><span class="pulse"></span> Hoạt động • Đồng bộ TanhBot 24/7</div>
@@ -730,96 +821,7 @@ html[data-ts-theme="black"] .ts-cart-badge { background: #fff; color: #000; }
       </div>
     </div>
   </section>
-  <!-- TANH_SHOP_START -->
-<section id="shop">
-  <div id="tanh-shop-wrap">
-    <div class="ts-tabs" role="tablist">
-      <button type="button" class="ts-tab active" data-ts-jump="#shop">Cửa hàng</button>
-      <button type="button" class="ts-tab" data-ts-jump="#download">Tải Client</button>
-      <a class="ts-tab" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Discord</a>
-    </div>
-
-    <div class="ts-head">
-      <div>
-        <p class="ts-eyebrow">TANH SHOP • BLOX FRUITS</p>
-        <h2 class="ts-title">Bảng giá Gamepass &amp; Trái vĩnh viễn</h2>
-        <p class="ts-sub">Chọn món, copy mã đơn và mở phòng giao dịch riêng với Admin trên Discord.</p>
-      </div>
-      <div class="ts-rate-pill">Tỷ giá: <b>1.000 R$ = 160k</b> (Rate 160)</div>
-    </div>
-
-    <div class="ts-search-row">
-      <svg class="ts-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
-      </svg>
-      <input id="ts-search" class="ts-search" type="search" placeholder="Tìm sản phẩm (VD: Buddha, Kitsune, Dragon, 2x Mastery)...">
-    </div>
-
-    <div class="ts-filters" id="ts-filters">
-      <button type="button" class="ts-chip active" data-cat="all">Tất cả (31)</button>
-      <button type="button" class="ts-chip" data-cat="gamepass">Gamepass (7)</button>
-      <button type="button" class="ts-chip" data-cat="rare">Rare → Legendary (11)</button>
-      <button type="button" class="ts-chip" data-cat="mythical">Mythical (13)</button>
-    </div>
-
-    <div class="ts-grid" id="ts-grid"></div>
-  </div>
-</section>
-
-<div id="tanh-bottom-bar">
-  <div class="ts-theme-box">
-    <span class="ts-theme-label">Đổi màu Web (7 màu)</span>
-    <div class="ts-dots" id="ts-dots">
-      <button type="button" class="ts-dot" data-theme="blue" title="Xanh dương" style="background:#38bdf8"></button>
-      <button type="button" class="ts-dot" data-theme="purple" title="Tím" style="background:#a855f7"></button>
-      <button type="button" class="ts-dot" data-theme="green" title="Xanh lá" style="background:#10b981"></button>
-      <button type="button" class="ts-dot" data-theme="orange" title="Cam" style="background:#f97316"></button>
-      <button type="button" class="ts-dot" data-theme="pink" title="Hồng" style="background:#ec4899"></button>
-      <button type="button" class="ts-dot" data-theme="white" title="Trắng" style="background:#ffffff"></button>
-      <button type="button" class="ts-dot" data-theme="black" title="Đen" style="background:#0a0a0a"></button>
-    </div>
-  </div>
-  <div class="ts-nav-btns">
-    <button type="button" class="ts-bnav" id="ts-go-home" aria-label="Trang chủ">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
-      <span>Trang chủ</span>
-    </button>
-    <button type="button" class="ts-bnav" id="ts-go-reload" aria-label="Làm mới">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8m0-5v5h-5"/></svg>
-      <span>Làm mới</span>
-    </button>
-    <button type="button" class="ts-bnav" id="ts-open-cart" aria-label="Giỏ hàng">
-      <span class="ts-cart-badge" id="ts-cart-count">0</span>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>
-      <span>Giỏ hàng</span>
-    </button>
-  </div>
-</div>
-
-<div id="tanh-cart-modal" aria-hidden="true">
-  <div class="ts-modal-box">
-    <div class="ts-modal-hd">
-      <h3>🛒 Giỏ hàng &amp; Đặt đơn</h3>
-      <button type="button" class="ts-close" id="ts-close-cart">×</button>
-    </div>
-    <div id="ts-cart-items"></div>
-    <input id="ts-roblox-user" class="ts-input" type="text" placeholder="Tên tài khoản Roblox / ghi chú (không bắt buộc)">
-    <div class="ts-sum">
-      <div>
-        <div id="ts-order-code" style="font-size:12px;color:var(--ts-muted)">Mã đơn: --</div>
-        <div id="ts-total-robux" style="font-size:12px;color:var(--ts-muted)">Tổng Robux: 0 R$</div>
-      </div>
-      <b id="ts-total-vnd">0đ</b>
-    </div>
-    <div class="ts-modal-actions">
-      <button type="button" class="ts-btn-copy" id="ts-copy-order">Sao chép nội dung đơn hàng</button>
-      <a class="ts-btn-discord" id="ts-send-discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Copy đơn &amp; Mở Discord chốt đơn</a>
-    </div>
-  </div>
-</div>
-<div id="tanh-shop-toast"></div>
-<!-- TANH_SHOP_END -->
-<section id="discord">
+  <section id="discord">
     <div class="wrap">
       <div class="discord-box reveal">
         <div class="discord-inner">
@@ -1415,7 +1417,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnima
     var jump = e.target.closest("[data-ts-jump]");
     if (jump) {
       var sel = jump.getAttribute("data-ts-jump");
-      var tgt = document.querySelector(sel) || document.querySelector('[data-link="vng"]');
+      var dl = document.querySelector('[data-link="vng"]'); var tgt = document.querySelector(sel) || (dl && (dl.closest('section') || dl));
       document.querySelectorAll(".ts-tab[data-ts-jump]").forEach(function (b) { b.classList.remove("active"); });
       jump.classList.add("active");
       if (tgt) tgt.scrollIntoView({ behavior: "smooth", block: "start" });
