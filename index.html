@@ -195,6 +195,358 @@ footer { border-top: 1px solid var(--border); padding: 44px 0 54px; background: 
     padding-bottom: 60px !important;
   }
 </style>
+<style id="tanh-shop-css">
+:root {
+  --ts-bg: #070b14;
+  --ts-card: rgba(16, 24, 40, 0.90);
+  --ts-card-2: rgba(24, 34, 56, 0.92);
+  --ts-border: rgba(148, 163, 184, 0.18);
+  --ts-text: #f1f5f9;
+  --ts-muted: #94a3b8;
+  --ts-accent: #38bdf8;
+  --ts-accent-2: #6366f1;
+  --ts-btn-bg: #facc15;
+  --ts-btn-fg: #0f172a;
+  --ts-ok: #10b981;
+  --ts-hot: #f97316;
+  --ts-bar-bg: rgba(10, 15, 28, 0.94);
+  --ts-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+html[data-ts-theme="blue"]   { --ts-accent:#38bdf8; --ts-accent-2:#3b82f6; --ts-btn-bg:#facc15; --ts-btn-fg:#0f172a; }
+html[data-ts-theme="purple"] { --ts-accent:#a855f7; --ts-accent-2:#6366f1; --ts-btn-bg:#a855f7; --ts-btn-fg:#ffffff; }
+html[data-ts-theme="green"]  { --ts-accent:#10b981; --ts-accent-2:#06b6d4; --ts-btn-bg:#10b981; --ts-btn-fg:#052e16; }
+html[data-ts-theme="orange"] { --ts-accent:#f97316; --ts-accent-2:#eab308; --ts-btn-bg:#f97316; --ts-btn-fg:#ffffff; }
+html[data-ts-theme="pink"]   { --ts-accent:#ec4899; --ts-accent-2:#a855f7; --ts-btn-bg:#ec4899; --ts-btn-fg:#ffffff; }
+
+html[data-ts-theme="white"] {
+  --bg: #f4f6f9; --bg2: #ffffff; --card: #ffffff; --surface: #ffffff;
+  --text: #0f172a; --muted: #475569; --border: #e2e8f0;
+  --ts-bg: #f4f6f9; --ts-card: #ffffff; --ts-card-2: #f1f5f9;
+  --ts-border: #dce3ec; --ts-text: #0f172a; --ts-muted: #475569;
+  --ts-accent: #2563eb; --ts-accent-2: #1d4ed8;
+  --ts-btn-bg: #facc15; --ts-btn-fg: #0f172a;
+  --ts-bar-bg: rgba(255, 255, 255, 0.96);
+  --ts-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  color-scheme: light;
+}
+html[data-ts-theme="white"] body {
+  background: #f4f6f9 !important;
+  background-image: radial-gradient(circle at 15% 10%, rgba(37,99,235,.06), transparent 40%), radial-gradient(circle at 85% 20%, rgba(99,102,241,.05), transparent 40%) !important;
+  color: #0f172a !important;
+}
+html[data-ts-theme="white"] header,
+html[data-ts-theme="white"] nav,
+html[data-ts-theme="white"] footer {
+  background: rgba(255,255,255,0.92) !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+html[data-ts-theme="white"] header a,
+html[data-ts-theme="white"] nav a,
+html[data-ts-theme="white"] h1,
+html[data-ts-theme="white"] h2,
+html[data-ts-theme="white"] h3,
+html[data-ts-theme="white"] h4,
+html[data-ts-theme="white"] summary {
+  color: #0f172a !important;
+}
+html[data-ts-theme="white"] p,
+html[data-ts-theme="white"] small,
+html[data-ts-theme="white"] .foot-col a {
+  color: #475569 !important;
+}
+html[data-ts-theme="white"] .card,
+html[data-ts-theme="white"] .dl-card,
+html[data-ts-theme="white"] .feat,
+html[data-ts-theme="white"] .step-card,
+html[data-ts-theme="white"] .sync-card,
+html[data-ts-theme="white"] .sync-item,
+html[data-ts-theme="white"] .stat,
+html[data-ts-theme="white"] details,
+html[data-ts-theme="white"] .discord-box {
+  background: #ffffff !important;
+  border-color: #dce3ec !important;
+  color: #0f172a !important;
+  box-shadow: 0 4px 14px rgba(15,23,42,.05) !important;
+}
+html[data-ts-theme="white"] .copy-btn {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html[data-ts-theme="black"] {
+  --bg: #000000; --bg2: #0a0a0c; --card: #111113; --surface: #111113;
+  --text: #fafafa; --muted: #a1a1aa; --border: #262629;
+  --ts-bg: #000000; --ts-card: #0d0d0f; --ts-card-2: #16161a;
+  --ts-border: #262629; --ts-text: #ffffff; --ts-muted: #a1a1aa;
+  --ts-accent: #ffffff; --ts-accent-2: #d4d4d8;
+  --ts-btn-bg: #ffffff; --ts-btn-fg: #000000;
+  --ts-bar-bg: rgba(8, 8, 10, 0.96);
+  --ts-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
+  color-scheme: dark;
+}
+html[data-ts-theme="black"] body {
+  background: #000000 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+}
+html[data-ts-theme="black"] header,
+html[data-ts-theme="black"] nav,
+html[data-ts-theme="black"] footer {
+  background: rgba(5,5,7,0.94) !important;
+  border-color: #262629 !important;
+  color: #ffffff !important;
+}
+html[data-ts-theme="black"] .card,
+html[data-ts-theme="black"] .dl-card,
+html[data-ts-theme="black"] .feat,
+html[data-ts-theme="black"] .step-card,
+html[data-ts-theme="black"] .sync-card,
+html[data-ts-theme="black"] .sync-item,
+html[data-ts-theme="black"] .stat,
+html[data-ts-theme="black"] details,
+html[data-ts-theme="black"] .discord-box {
+  background: #0d0d0f !important;
+  border-color: #262629 !important;
+  color: #fafafa !important;
+  box-shadow: none !important;
+}
+html[data-ts-theme="black"] .copy-btn {
+  background: #18181b !important;
+  border-color: #3f3f46 !important;
+  color: #ffffff !important;
+}
+
+body { padding-bottom: 92px !important; }
+
+#tanh-shop-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 16px 28px;
+  color: var(--ts-text);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+#tanh-shop-wrap * { box-sizing: border-box; }
+
+.ts-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 5px;
+  margin: 4px 0 18px;
+  border-radius: 999px;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-border);
+  box-shadow: var(--ts-shadow);
+}
+.ts-tab {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  background: transparent;
+  color: var(--ts-muted);
+  text-decoration: none;
+  text-align: center;
+  transition: .18s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ts-tab.active {
+  background: linear-gradient(135deg, var(--ts-accent), var(--ts-accent-2));
+  color: #ffffff;
+}
+html[data-ts-theme="black"] .ts-tab.active { background: #ffffff; color: #000000; }
+
+.ts-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.ts-eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ts-accent);
+  margin: 0 0 4px;
+}
+.ts-title { font-size: clamp(22px, 5vw, 30px); font-weight: 800; margin: 0; line-height: 1.2; color: var(--ts-text); }
+.ts-sub { margin: 4px 0 0; font-size: 13px; color: var(--ts-muted); }
+.ts-rate-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-border);
+  color: var(--ts-text);
+}
+.ts-rate-pill b { color: var(--ts-accent); }
+
+.ts-search-row { position: relative; margin-bottom: 12px; }
+.ts-search {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  border-radius: 14px;
+  border: 1px solid var(--ts-border);
+  background: var(--ts-card);
+  color: var(--ts-text);
+  font-size: 14px;
+  outline: none;
+}
+.ts-search:focus { border-color: var(--ts-accent); }
+.ts-search::placeholder { color: var(--ts-muted); }
+.ts-search-ico {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--ts-muted);
+  pointer-events: none;
+}
+
+.ts-filters {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+  scrollbar-width: none;
+}
+.ts-filters::-webkit-scrollbar { display: none; }
+.ts-chip {
+  flex: 0 0 auto;
+  border: 1px solid var(--ts-border);
+  background: var(--ts-card);
+  color: var(--ts-muted);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ts-chip.active { border-color: var(--ts-accent); color: var(--ts-text); background: var(--ts-card-2); }
+
+.ts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 720px) { .ts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+@media (min-width: 1024px) { .ts-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.ts-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-border);
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: var(--ts-shadow);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.ts-card:hover { transform: translateY(-2px); border-color: var(--ts-accent); }
+.ts-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.ts-thumb {
+  width: 50px; height: 50px; border-radius: 13px;
+  display: grid; place-items: center; font-size: 25px; flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+.ts-badge { font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; color: #fff; white-space: nowrap; }
+.ts-badge.ok { background: var(--ts-ok); }
+.ts-badge.hot { background: var(--ts-hot); }
+.ts-name { font-size: 13.8px; font-weight: 700; line-height: 1.3; margin: 0 0 4px; color: var(--ts-text); }
+.ts-robux { font-size: 11.8px; color: var(--ts-muted); margin: 0 0 8px; }
+.ts-price { font-size: 16px; font-weight: 800; color: var(--ts-accent); margin: auto 0 10px; }
+.ts-actions { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+.ts-buy {
+  border: 0; border-radius: 10px; padding: 9px 8px; font-size: 12.8px; font-weight: 800;
+  cursor: pointer; background: var(--ts-btn-bg); color: var(--ts-btn-fg);
+}
+.ts-add {
+  border: 1px solid var(--ts-border); border-radius: 10px; padding: 9px 10px; font-size: 12.5px;
+  font-weight: 800; cursor: pointer; background: var(--ts-card-2); color: var(--ts-text);
+}
+.ts-empty {
+  grid-column: 1 / -1; text-align: center; padding: 36px 16px;
+  border-radius: 16px; border: 1px dashed var(--ts-border); color: var(--ts-muted); font-size: 14px;
+}
+
+#tanh-bottom-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 9990;
+  background: var(--ts-bar-bg); backdrop-filter: blur(12px);
+  border-top: 1px solid var(--ts-border);
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  color: var(--ts-text); font-family: inherit;
+}
+.ts-theme-box { display: flex; flex-direction: column; gap: 4px; }
+.ts-theme-label { font-size: 10.5px; font-weight: 700; color: var(--ts-muted); }
+.ts-dots { display: flex; align-items: center; gap: 6px; }
+.ts-dot { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid rgba(148,163,184,.55); cursor: pointer; padding: 0; }
+.ts-dot.active { transform: scale(1.16); box-shadow: 0 0 0 2px var(--ts-bg), 0 0 0 4px var(--ts-accent); }
+html[data-ts-theme="white"] .ts-dot.active { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #0f172a; }
+html[data-ts-theme="black"] .ts-dot.active { box-shadow: 0 0 0 2px #000, 0 0 0 4px #fff; }
+.ts-nav-btns { display: flex; align-items: center; gap: 6px; }
+.ts-bnav {
+  border: 0; background: transparent; color: var(--ts-text);
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  font-size: 10.5px; font-weight: 600; padding: 4px 8px; border-radius: 10px; cursor: pointer; position: relative;
+}
+.ts-cart-badge {
+  position: absolute; top: 0; right: 6px; min-width: 16px; height: 16px; padding: 0 4px;
+  border-radius: 999px; background: var(--ts-accent); color: #fff; font-size: 10px; font-weight: 800; display: grid; place-items: center;
+}
+html[data-ts-theme="black"] .ts-cart-badge { background: #fff; color: #000; }
+
+#tanh-cart-modal {
+  position: fixed; inset: 0; z-index: 9999; display: none; align-items: flex-end; justify-content: center;
+  background: rgba(0,0,0,0.65); backdrop-filter: blur(4px);
+}
+#tanh-cart-modal.open { display: flex; }
+@media (min-width: 640px) { #tanh-cart-modal { align-items: center; padding: 16px; } }
+.ts-modal-box {
+  width: 100%; max-width: 480px; max-height: 88vh; overflow-y: auto;
+  background: var(--ts-card); border: 1px solid var(--ts-border); border-radius: 20px 20px 0 0; padding: 18px; color: var(--ts-text);
+}
+@media (min-width: 640px) { .ts-modal-box { border-radius: 20px; } }
+.ts-modal-hd { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.ts-modal-hd h3 { margin: 0; font-size: 17px; color: var(--ts-text); }
+.ts-close { border: 1px solid var(--ts-border); background: var(--ts-card-2); color: var(--ts-text); width: 32px; height: 32px; border-radius: 10px; font-size: 18px; cursor: pointer; }
+.ts-citem {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 10px; border-radius: 12px; background: var(--ts-card-2); border: 1px solid var(--ts-border); margin-bottom: 8px;
+}
+.ts-citem-info { min-width: 0; flex: 1; }
+.ts-citem-name { font-size: 13.5px; font-weight: 700; color: var(--ts-text); }
+.ts-citem-meta { font-size: 11.8px; color: var(--ts-muted); margin-top: 2px; }
+.ts-qty { display: flex; align-items: center; gap: 6px; }
+.ts-qty button { width: 26px; height: 26px; border-radius: 8px; border: 1px solid var(--ts-border); background: var(--ts-card); color: var(--ts-text); font-weight: 800; cursor: pointer; }
+.ts-input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--ts-border); background: var(--ts-card-2); color: var(--ts-text); font-size: 13.5px; margin-top: 8px; outline: none; }
+.ts-sum { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; margin: 10px 0 8px; border-top: 1px solid var(--ts-border); border-bottom: 1px solid var(--ts-border); font-size: 14px; }
+.ts-sum b { font-size: 18px; color: var(--ts-accent); }
+.ts-modal-actions { display: grid; gap: 8px; margin-top: 10px; }
+.ts-btn-discord { border: 0; border-radius: 12px; padding: 12px; font-size: 14px; font-weight: 800; cursor: pointer; background: #5865f2; color: #fff; text-align: center; text-decoration: none; }
+.ts-btn-copy { border: 1px solid var(--ts-border); border-radius: 12px; padding: 11px; font-size: 13.5px; font-weight: 700; cursor: pointer; background: var(--ts-card-2); color: var(--ts-text); }
+#tanh-shop-toast {
+  position: fixed; left: 50%; bottom: 92px; transform: translateX(-50%) translateY(16px);
+  background: #0f172a; color: #fff; border: 1px solid rgba(255,255,255,.16);
+  padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  opacity: 0; pointer-events: none; z-index: 10000; transition: .2s ease; white-space: nowrap;
+}
+#tanh-shop-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
 </head>
 <body>
 <canvas id="bgCanvas" aria-hidden="true"></canvas>
@@ -342,7 +694,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0 54px; background: 
           <div><h3>Arceus X Global</h3><p>Phiên bản quốc tế cập nhật liên tục theo bản Roblox mới.</p></div>
           <div class="dl-meta"><span>APK</span><span>Quốc tế</span><span>Đồng bộ TanhBot</span></div>
           <div class="dl-actions">
-            <a data-link="arceus-global" href="https://www.mediafire.com/file/4cjf6e6jqzwv0so/Roblox.Arceus.X.NEO.2.4.5.apk/file" class="btn btn-primary">↓ Tải xuống</a>
+            <a data-link="arceus-global" href="#" class="btn btn-primary">↓ Tải xuống</a>
             <button class="copy-btn" type="button" data-copy="arceus-global" aria-label="Sao chép link Arceus X Global" title="Sao chép link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
           </div>
         </article>
@@ -378,7 +730,96 @@ footer { border-top: 1px solid var(--border); padding: 44px 0 54px; background: 
       </div>
     </div>
   </section>
-  <section id="discord">
+  <!-- TANH_SHOP_START -->
+<section id="shop">
+  <div id="tanh-shop-wrap">
+    <div class="ts-tabs" role="tablist">
+      <button type="button" class="ts-tab active" data-ts-jump="#shop">Cửa hàng</button>
+      <button type="button" class="ts-tab" data-ts-jump="#download">Tải Client</button>
+      <a class="ts-tab" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Discord</a>
+    </div>
+
+    <div class="ts-head">
+      <div>
+        <p class="ts-eyebrow">TANH SHOP • BLOX FRUITS</p>
+        <h2 class="ts-title">Bảng giá Gamepass &amp; Trái vĩnh viễn</h2>
+        <p class="ts-sub">Chọn món, copy mã đơn và mở phòng giao dịch riêng với Admin trên Discord.</p>
+      </div>
+      <div class="ts-rate-pill">Tỷ giá: <b>1.000 R$ = 160k</b> (Rate 160)</div>
+    </div>
+
+    <div class="ts-search-row">
+      <svg class="ts-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input id="ts-search" class="ts-search" type="search" placeholder="Tìm sản phẩm (VD: Buddha, Kitsune, Dragon, 2x Mastery)...">
+    </div>
+
+    <div class="ts-filters" id="ts-filters">
+      <button type="button" class="ts-chip active" data-cat="all">Tất cả (31)</button>
+      <button type="button" class="ts-chip" data-cat="gamepass">Gamepass (7)</button>
+      <button type="button" class="ts-chip" data-cat="rare">Rare → Legendary (11)</button>
+      <button type="button" class="ts-chip" data-cat="mythical">Mythical (13)</button>
+    </div>
+
+    <div class="ts-grid" id="ts-grid"></div>
+  </div>
+</section>
+
+<div id="tanh-bottom-bar">
+  <div class="ts-theme-box">
+    <span class="ts-theme-label">Đổi màu Web (7 màu)</span>
+    <div class="ts-dots" id="ts-dots">
+      <button type="button" class="ts-dot" data-theme="blue" title="Xanh dương" style="background:#38bdf8"></button>
+      <button type="button" class="ts-dot" data-theme="purple" title="Tím" style="background:#a855f7"></button>
+      <button type="button" class="ts-dot" data-theme="green" title="Xanh lá" style="background:#10b981"></button>
+      <button type="button" class="ts-dot" data-theme="orange" title="Cam" style="background:#f97316"></button>
+      <button type="button" class="ts-dot" data-theme="pink" title="Hồng" style="background:#ec4899"></button>
+      <button type="button" class="ts-dot" data-theme="white" title="Trắng" style="background:#ffffff"></button>
+      <button type="button" class="ts-dot" data-theme="black" title="Đen" style="background:#0a0a0a"></button>
+    </div>
+  </div>
+  <div class="ts-nav-btns">
+    <button type="button" class="ts-bnav" id="ts-go-home" aria-label="Trang chủ">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Trang chủ</span>
+    </button>
+    <button type="button" class="ts-bnav" id="ts-go-reload" aria-label="Làm mới">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36L21 8m0-5v5h-5"/></svg>
+      <span>Làm mới</span>
+    </button>
+    <button type="button" class="ts-bnav" id="ts-open-cart" aria-label="Giỏ hàng">
+      <span class="ts-cart-badge" id="ts-cart-count">0</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+      <span>Giỏ hàng</span>
+    </button>
+  </div>
+</div>
+
+<div id="tanh-cart-modal" aria-hidden="true">
+  <div class="ts-modal-box">
+    <div class="ts-modal-hd">
+      <h3>🛒 Giỏ hàng &amp; Đặt đơn</h3>
+      <button type="button" class="ts-close" id="ts-close-cart">×</button>
+    </div>
+    <div id="ts-cart-items"></div>
+    <input id="ts-roblox-user" class="ts-input" type="text" placeholder="Tên tài khoản Roblox / ghi chú (không bắt buộc)">
+    <div class="ts-sum">
+      <div>
+        <div id="ts-order-code" style="font-size:12px;color:var(--ts-muted)">Mã đơn: --</div>
+        <div id="ts-total-robux" style="font-size:12px;color:var(--ts-muted)">Tổng Robux: 0 R$</div>
+      </div>
+      <b id="ts-total-vnd">0đ</b>
+    </div>
+    <div class="ts-modal-actions">
+      <button type="button" class="ts-btn-copy" id="ts-copy-order">Sao chép nội dung đơn hàng</button>
+      <a class="ts-btn-discord" id="ts-send-discord" href="https://discord.gg/PeAUPK7hkY" target="_blank" rel="noopener noreferrer">Copy đơn &amp; Mở Discord chốt đơn</a>
+    </div>
+  </div>
+</div>
+<div id="tanh-shop-toast"></div>
+<!-- TANH_SHOP_END -->
+<section id="discord">
     <div class="wrap">
       <div class="discord-box reveal">
         <div class="discord-inner">
@@ -741,5 +1182,277 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnima
 </script>
 <!-- TANH-MENU-END -->
 
+<script id="tanh-shop-js">
+(function () {
+  var DISCORD = "https://discord.gg/PeAUPK7hkY";
+  var PRODUCTS = [
+    { id: "fastboat", cat: "gamepass", name: "Fast Boats", robux: 350, price: 56000, icon: "🚤", bg: "linear-gradient(135deg,#0ea5e9,#1d4ed8)" },
+    { id: "bossdrop", cat: "gamepass", name: "2x Boss Drops", robux: 350, price: 56000, icon: "👑", bg: "linear-gradient(135deg,#f59e0b,#b45309)" },
+    { id: "storage", cat: "gamepass", name: "+1 Fruit Storage", robux: 400, price: 64000, icon: "📦", bg: "linear-gradient(135deg,#10b981,#047857)", hot: true },
+    { id: "mastery", cat: "gamepass", name: "2x Mastery", robux: 450, price: 72000, icon: "⚔️", bg: "linear-gradient(135deg,#6366f1,#4338ca)", hot: true },
+    { id: "2xmoney", cat: "gamepass", name: "2x Money", robux: 450, price: 72000, icon: "💰", bg: "linear-gradient(135deg,#eab308,#ca8a04)", hot: true },
+    { id: "yoru", cat: "gamepass", name: "Dark Blade (Yoru)", robux: 1200, price: 192000, icon: "🗡️", bg: "linear-gradient(135deg,#22c55e,#14532d)", hot: true },
+    { id: "notifier", cat: "gamepass", name: "Fruit Notifier", robux: 2700, price: 432000, icon: "🧭", bg: "linear-gradient(135deg,#ec4899,#9d174d)" },
+
+    { id: "magma", cat: "rare", name: "Perm Magma", robux: 1300, price: 208000, icon: "🌋", bg: "linear-gradient(135deg,#ef4444,#9a3412)" },
+    { id: "quake", cat: "rare", name: "Perm Quake", robux: 1500, price: 240000, icon: "🌊", bg: "linear-gradient(135deg,#0284c7,#1e3a8a)" },
+    { id: "buddha", cat: "rare", name: "Perm Buddha", robux: 1650, price: 264000, icon: "🟡", bg: "linear-gradient(135deg,#facc15,#b45309)", hot: true },
+    { id: "love", cat: "rare", name: "Perm Love", robux: 1700, price: 272000, icon: "💗", bg: "linear-gradient(135deg,#f472b6,#be185d)" },
+    { id: "spider", cat: "rare", name: "Perm Spider", robux: 1800, price: 288000, icon: "🕷️", bg: "linear-gradient(135deg,#64748b,#1e293b)" },
+    { id: "sound", cat: "rare", name: "Perm Sound", robux: 1900, price: 304000, icon: "🎵", bg: "linear-gradient(135deg,#38bdf8,#6366f1)" },
+    { id: "phoenix", cat: "rare", name: "Perm Phoenix", robux: 2000, price: 320000, icon: "🔥", bg: "linear-gradient(135deg,#06b6d4,#f59e0b)" },
+    { id: "portal", cat: "rare", name: "Perm Portal", robux: 2000, price: 320000, icon: "🌀", bg: "linear-gradient(135deg,#3b82f6,#7c3aed)", hot: true },
+    { id: "rumble", cat: "rare", name: "Perm Rumble", robux: 2100, price: 336000, icon: "⚡", bg: "linear-gradient(135deg,#0ea5e9,#312e81)" },
+    { id: "pain", cat: "rare", name: "Perm Pain", robux: 2200, price: 352000, icon: "🐾", bg: "linear-gradient(135deg,#f43f5e,#881337)" },
+    { id: "blizzard", cat: "rare", name: "Perm Blizzard", robux: 2250, price: 360000, icon: "❄️", bg: "linear-gradient(135deg,#7dd3fc,#0369a1)" },
+
+    { id: "gravity", cat: "mythical", name: "Perm Gravity", robux: 2300, price: 368000, icon: "☄️", bg: "linear-gradient(135deg,#7e22ce,#312e81)" },
+    { id: "mammoth", cat: "mythical", name: "Perm Mammoth", robux: 2350, price: 376000, icon: "🦣", bg: "linear-gradient(135deg,#a16207,#451a03)" },
+    { id: "trex", cat: "mythical", name: "Perm T-Rex", robux: 2350, price: 376000, icon: "🦖", bg: "linear-gradient(135deg,#16a34a,#064e3b)" },
+    { id: "dough", cat: "mythical", name: "Perm Dough", robux: 2400, price: 384000, icon: "🍩", bg: "linear-gradient(135deg,#f59e0b,#db2777)", hot: true },
+    { id: "shadow", cat: "mythical", name: "Perm Shadow", robux: 2425, price: 388000, icon: "🦇", bg: "linear-gradient(135deg,#4c1d95,#0f172a)" },
+    { id: "venom", cat: "mythical", name: "Perm Venom", robux: 2450, price: 392000, icon: "☠️", bg: "linear-gradient(135deg,#9333ea,#4c1d95)" },
+    { id: "control", cat: "mythical", name: "Perm Control", robux: 2500, price: 400000, icon: "💠", bg: "linear-gradient(135deg,#06b6d4,#1d4ed8)" },
+    { id: "gas", cat: "mythical", name: "Perm Gas", robux: 2500, price: 400000, icon: "💨", bg: "linear-gradient(135deg,#38bdf8,#0f766e)" },
+    { id: "spirit", cat: "mythical", name: "Perm Spirit", robux: 2550, price: 408000, icon: "👻", bg: "linear-gradient(135deg,#60a5fa,#ef4444)" },
+    { id: "leopard", cat: "mythical", name: "Perm Leopard (Tiger)", robux: 3000, price: 480000, icon: "🐆", bg: "linear-gradient(135deg,#f97316,#7c2d12)" },
+    { id: "yeti", cat: "mythical", name: "Perm Yeti", robux: 3000, price: 480000, icon: "🦍", bg: "linear-gradient(135deg,#67e8f9,#1e40af)" },
+    { id: "kitsune", cat: "mythical", name: "Perm Kitsune", robux: 4000, price: 640000, icon: "🦊", bg: "linear-gradient(135deg,#3b82f6,#a855f7)", hot: true },
+    { id: "dragon", cat: "mythical", name: "Perm Dragon (East / West)", robux: 5000, price: 800000, icon: "🐉", bg: "linear-gradient(135deg,#f97316,#dc2626)", hot: true }
+  ];
+
+  var cat = "all";
+  var query = "";
+  var cart = [];
+  var orderCode = "TANH-" + Math.floor(1000 + Math.random() * 9000);
+  try { cart = JSON.parse(localStorage.getItem("tanh_shop_cart") || "[]") || []; } catch (e) { cart = []; }
+
+  function vnd(n) { return Number(n).toLocaleString("vi-VN") + "đ"; }
+  function shortK(n) { return Math.round(n / 1000) + "k"; }
+  function saveCart() {
+    try { localStorage.setItem("tanh_shop_cart", JSON.stringify(cart)); } catch (e) {}
+    var count = cart.reduce(function (s, i) { return s + i.qty; }, 0);
+    var el = document.getElementById("ts-cart-count");
+    if (el) el.textContent = String(count);
+  }
+  function toast(msg) {
+    var t = document.getElementById("tanh-shop-toast");
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(window.__tsToastT);
+    window.__tsToastT = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+  function copyText(txt) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(txt).catch(function () { fallbackCopy(txt); });
+    }
+    fallbackCopy(txt);
+    return Promise.resolve();
+  }
+  function fallbackCopy(txt) {
+    var ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function renderGrid() {
+    var grid = document.getElementById("ts-grid");
+    if (!grid) return;
+    var q = query.trim().toLowerCase();
+    var list = PRODUCTS.filter(function (p) {
+      if (cat !== "all" && p.cat !== cat) return false;
+      if (q && p.name.toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    if (!list.length) {
+      grid.innerHTML = '<div class="ts-empty">Không tìm thấy sản phẩm phù hợp. Thử từ khóa khác nhé.</div>';
+      return;
+    }
+    grid.innerHTML = list.map(function (p) {
+      var badge = p.hot
+        ? '<span class="ts-badge hot">HOT</span>'
+        : '<span class="ts-badge ok">Còn hàng</span>';
+      return (
+        '<article class="ts-card">' +
+          '<div class="ts-card-top">' +
+            '<div class="ts-thumb" style="background:' + p.bg + '">' + p.icon + '</div>' +
+            badge +
+          '</div>' +
+          '<h3 class="ts-name">' + p.name + '</h3>' +
+          '<p class="ts-robux">' + p.robux.toLocaleString("vi-VN") + ' R$ • ' + shortK(p.price) + '</p>' +
+          '<div class="ts-price">' + vnd(p.price) + '</div>' +
+          '<div class="ts-actions">' +
+            '<button type="button" class="ts-buy" data-buy="' + p.id + '">Đặt hàng</button>' +
+            '<button type="button" class="ts-add" data-add="' + p.id + '" title="Thêm vào giỏ">+ Giỏ</button>' +
+          '</div>' +
+        '</article>'
+      );
+    }).join("");
+  }
+
+  function addToCart(id, openModal) {
+    var found = cart.find(function (i) { return i.id === id; });
+    if (found) found.qty += 1;
+    else cart.push({ id: id, qty: 1 });
+    saveCart();
+    renderCart();
+    if (openModal) toggleCart(true);
+    else {
+      var p = PRODUCTS.find(function (x) { return x.id === id; });
+      toast("Đã thêm " + (p ? p.name : "sản phẩm") + " vào giỏ");
+    }
+  }
+
+  function buildOrderText() {
+    var user = (document.getElementById("ts-roblox-user") || {}).value || "";
+    var lines = ["[ĐƠN HÀNG TANH SHOP] Mã đơn: " + orderCode];
+    var totalR = 0, totalV = 0;
+    cart.forEach(function (ci) {
+      var p = PRODUCTS.find(function (x) { return x.id === ci.id; });
+      if (!p) return;
+      totalR += p.robux * ci.qty;
+      totalV += p.price * ci.qty;
+      lines.push("- " + p.name + " x" + ci.qty + " (" + (p.robux * ci.qty) + " R$) = " + vnd(p.price * ci.qty));
+    });
+    lines.push("Tổng cộng: " + totalR.toLocaleString("vi-VN") + " R$ -> " + vnd(totalV));
+    if (user.trim()) lines.push("Tài khoản / Ghi chú: " + user.trim());
+    lines.push("Chốt đơn tại Discord: " + DISCORD);
+    return lines.join("\n");
+  }
+
+  function renderCart() {
+    var box = document.getElementById("ts-cart-items");
+    if (!box) return;
+    var totalR = 0, totalV = 0;
+    if (!cart.length) {
+      box.innerHTML = '<div class="ts-empty" style="padding:20px 10px">Giỏ hàng đang trống. Chọn sản phẩm để đặt mua nhé.</div>';
+    } else {
+      box.innerHTML = cart.map(function (ci) {
+        var p = PRODUCTS.find(function (x) { return x.id === ci.id; });
+        if (!p) return "";
+        totalR += p.robux * ci.qty;
+        totalV += p.price * ci.qty;
+        return (
+          '<div class="ts-citem">' +
+            '<div class="ts-citem-info">' +
+              '<div class="ts-citem-name">' + p.icon + ' ' + p.name + '</div>' +
+              '<div class="ts-citem-meta">' + (p.robux * ci.qty) + ' R$ • ' + vnd(p.price * ci.qty) + '</div>' +
+            '</div>' +
+            '<div class="ts-qty">' +
+              '<button type="button" data-qty="-1" data-id="' + p.id + '">-</button>' +
+              '<span>' + ci.qty + '</span>' +
+              '<button type="button" data-qty="1" data-id="' + p.id + '">+</button>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+    document.getElementById("ts-order-code").textContent = "Mã đơn: " + orderCode;
+    document.getElementById("ts-total-robux").textContent = "Tổng Robux: " + totalR.toLocaleString("vi-VN") + " R$";
+    document.getElementById("ts-total-vnd").textContent = vnd(totalV);
+  }
+
+  function toggleCart(show) {
+    var m = document.getElementById("tanh-cart-modal");
+    if (!m) return;
+    m.classList.toggle("open", !!show);
+    m.setAttribute("aria-hidden", show ? "false" : "true");
+    if (show) renderCart();
+  }
+
+  function applyTheme(t) {
+    document.documentElement.setAttribute("data-ts-theme", t);
+    try { localStorage.setItem("tanh_shop_theme", t); } catch (e) {}
+    document.querySelectorAll("#ts-dots .ts-dot").forEach(function (d) {
+      d.classList.toggle("active", d.getAttribute("data-theme") === t);
+    });
+  }
+
+  var nav = document.querySelector("header nav");
+  if (nav && !nav.querySelector('a[href="#shop"]')) {
+    var a = document.createElement("a");
+    a.href = "#shop";
+    a.textContent = "Cửa hàng";
+    nav.insertBefore(a, nav.firstChild);
+  }
+
+  document.addEventListener("click", function (e) {
+    var chip = e.target.closest("#ts-filters .ts-chip");
+    if (chip) {
+      cat = chip.getAttribute("data-cat") || "all";
+      document.querySelectorAll("#ts-filters .ts-chip").forEach(function (c) { c.classList.remove("active"); });
+      chip.classList.add("active");
+      renderGrid();
+      return;
+    }
+    var buy = e.target.closest("[data-buy]");
+    if (buy) { addToCart(buy.getAttribute("data-buy"), true); return; }
+    var add = e.target.closest("[data-add]");
+    if (add) { addToCart(add.getAttribute("data-add"), false); return; }
+    var qbtn = e.target.closest("[data-qty]");
+    if (qbtn) {
+      var id = qbtn.getAttribute("data-id");
+      var d = Number(qbtn.getAttribute("data-qty"));
+      var item = cart.find(function (x) { return x.id === id; });
+      if (item) {
+        item.qty += d;
+        if (item.qty <= 0) cart = cart.filter(function (x) { return x.id !== id; });
+        saveCart();
+        renderCart();
+      }
+      return;
+    }
+    var dot = e.target.closest("#ts-dots .ts-dot");
+    if (dot) {
+      var th = dot.getAttribute("data-theme");
+      applyTheme(th);
+      toast("Đã đổi màu: " + dot.title);
+      return;
+    }
+    var jump = e.target.closest("[data-ts-jump]");
+    if (jump) {
+      var sel = jump.getAttribute("data-ts-jump");
+      var tgt = document.querySelector(sel) || document.querySelector('[data-link="vng"]');
+      document.querySelectorAll(".ts-tab[data-ts-jump]").forEach(function (b) { b.classList.remove("active"); });
+      jump.classList.add("active");
+      if (tgt) tgt.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    if (e.target.id === "tanh-cart-modal") toggleCart(false);
+  });
+
+  var sInput = document.getElementById("ts-search");
+  if (sInput) sInput.addEventListener("input", function () { query = this.value; renderGrid(); });
+  var btnOpen = document.getElementById("ts-open-cart");
+  if (btnOpen) btnOpen.addEventListener("click", function () { toggleCart(true); });
+  var btnClose = document.getElementById("ts-close-cart");
+  if (btnClose) btnClose.addEventListener("click", function () { toggleCart(false); });
+  var btnHome = document.getElementById("ts-go-home");
+  if (btnHome) btnHome.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  var btnReload = document.getElementById("ts-go-reload");
+  if (btnReload) btnReload.addEventListener("click", function () { location.reload(); });
+  var btnCopy = document.getElementById("ts-copy-order");
+  if (btnCopy) btnCopy.addEventListener("click", function () {
+    if (!cart.length) return toast("Giỏ hàng đang trống");
+    copyText(buildOrderText()).then(function () { toast("Đã copy đơn " + orderCode); });
+  });
+  var btnDiscord = document.getElementById("ts-send-discord");
+  if (btnDiscord) btnDiscord.addEventListener("click", function () {
+    if (cart.length) {
+      copyText(buildOrderText());
+      toast("Đã copy đơn " + orderCode + " — dán vào Discord nhé");
+    }
+  });
+
+  var savedTheme = "blue";
+  try { savedTheme = localStorage.getItem("tanh_shop_theme") || "blue"; } catch (e) {}
+  applyTheme(savedTheme);
+  saveCart();
+  renderGrid();
+})();
+</script>
 </body>
 </html>
